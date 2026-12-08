@@ -2,7 +2,7 @@
 
 > แอปพลิเคชันแนะนำสินค้าสำหรับธุรกิจ E-commerce ที่ผสานเทคโนโลยี Augmented Reality (AR) โดยใช้ระบบ Computer Vision ในการตรวจจับตำแหน่งและเรนเดอร์โมเดลสินค้า 3 มิติแบบเรียลไทม์
 
----ห
+---
 
 ## 📖 เกี่ยวกับโปรเจค (About The Project)
 
@@ -72,7 +72,7 @@ AR-Ecommerce-Thesis/
 
 | หน้าจอแนะนำสินค้า (User Result) | การตรวจจับตำแหน่ง (Tracking) | การเรนเดอร์สินค้า 3 มิติ (3D AR) |
 | :---: | :---: | :---: |
-| ![UI Screenshot](https://drive.google.com/file/d/1wvLiaOmQ6mkun_1LSY_-AzDMinhNd9FG/view?usp=sharing) | ![Tracking Screenshot](https://drive.google.com/file/d/1f-MwHH4K7f228gcym0NoZrD434GOkWbm/view?usp=sharing) | ![3D Render Screenshot](https://drive.google.com/file/d/1uhJjUV5-dKm6M4u9j8qQq-9w5NRod3Xc/view?usp=sharing) |
+| ![UI Screenshot](Artboard%207.png) | ![Tracking Screenshot](CV%201.png) | ![3D Render Screenshot](3D%201.png) |
 
 ---
 
